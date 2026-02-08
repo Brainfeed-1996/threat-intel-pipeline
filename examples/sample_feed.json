@@ -1,0 +1,8 @@
+{
+  "iocs": [
+    {"value": "8.8.8.8"},
+    {"value": "example.com"},
+    {"value": "https://example.com/login?next=/"},
+    {"value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+  ]
+}
